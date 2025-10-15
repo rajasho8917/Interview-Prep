@@ -1,0 +1,37 @@
+<template>
+    <lightning-card title="Create Contact" icon-name="standard:contact">
+        <div class="slds-m-around_medium">
+            <lightning-input label="First Name" 
+                class="contact-field"
+                value={firstName} 
+                required
+                message-when-value-missing="First Name is required"
+                pattern="^.{2,40}$"
+                message-when-pattern-mismatch="First Name must be between 2 and 40 characters"
+                onchange={handleFirstNameChange}>
+            </lightning-input>
+            <lightning-input label="Email" 
+                class="contact-field"
+                type="email" 
+                value={email}
+                pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+                message-when-value-missing="Email is required"
+                message-when-pattern-mismatch="Please enter a valid email address"
+                onchange={handleEmailChange}>
+            </lightning-input>
+            <lightning-input
+                label="Phone Number" 
+                class="contact-field"
+                type="tel"  
+                value={phone}
+                pattern="^[0-9]{10}$"
+                message-when-pattern-mismatch="Please enter a valid 10-digit phone number"
+                onchange={handlePhoneChange}>
+            </lightning-input>
+            <lightning-button label="Create Contact" 
+                variant="brand" 
+                onclick={createContact}>
+            </lightning-button>
+        </div>
+    </lightning-card>    
+</template>

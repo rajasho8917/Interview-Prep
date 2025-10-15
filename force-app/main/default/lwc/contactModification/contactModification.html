@@ -1,0 +1,14 @@
+<template>
+    <lightning-card title="Contact Modification" icon-name="standard:contact">
+        <div class="slds-m-around_medium">
+            <lightning-datatable
+                key-field="id"
+                data={contactsData.data}
+                columns={columns}
+                show-row-number-column
+                hide-checkbox-column
+            >
+            </lightning-datatable>
+        </div>
+    </lightning-card>
+</template>

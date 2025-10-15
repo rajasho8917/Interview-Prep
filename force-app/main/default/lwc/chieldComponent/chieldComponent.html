@@ -1,0 +1,14 @@
+<template>
+    <lightning-card title="Chield Component" icon-name="custom:custom14">
+        <p>What is Yor Name??</p>
+        <slot name="name"></slot>
+        <p>What is Yor Age??</p>
+        <slot name="age"></slot>
+        <div class="slds-m-around_medium">
+            <p>{message}</p>
+        </div>
+        <div class="slds-m-around_medium">
+            <lightning-button label="Click Me" onclick={handleClick}></lightning-button>
+        </div>
+    </lightning-card>
+</template>

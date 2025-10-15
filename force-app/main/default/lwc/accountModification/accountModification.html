@@ -1,0 +1,17 @@
+<template>
+    <lightning-card title="Account Modification" icon-name="standard:account">
+        <div class="slds-m-around_medium">
+            <lightning-datatable
+                key-field="id"
+                data={accountsData.data}
+                columns={columns}
+                onrowselection={handleRowSelection}
+                max-row-selection="1"
+            >
+            </lightning-datatable>
+        </div>
+        <div class="slds-m-around_medium">
+            <c-contact-modification account-id={selectedValue}></c-contact-modification>
+        </div>
+    </lightning-card>
+</template>

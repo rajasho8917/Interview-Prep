@@ -1,0 +1,14 @@
+<template>
+    <lightning-card title="Account Controller" icon-name="standard:account">
+        <div class="slds-m-around_medium">
+            <lightning-datatable
+                key-field="id"
+                data={accountsData.data}
+                columns={columns}
+                onrowselection={handleRowSelection}
+                max-row-selection="1"
+            >
+            </lightning-datatable>
+        </div>
+    </lightning-card>
+</template>
